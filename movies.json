@@ -1,0 +1,584 @@
+[
+  {
+    "name": "28 Days Later",
+    "genre": "supernatural",
+    "rating": 7.5,
+    "image": "https://resizing.flixster.com/NVaQgcA1Rl-NIDBW4xR1cHNv_nc=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p31044_p_v11_ba.jpg"
+  },
+  {
+    "name": "A Girl Walks Home Alone at Night",
+    "genre": "supernatural",
+    "rating": 7.0,
+    "image": "https://resizing.flixster.com/02YyggeO2jSOvMhbPeRJ4qenih4=/fit-in/180x240/v2/https://resizing.flixster.com/ApLHD_qLHkJLGYKC2w8EpT6bHXA=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzAzNjNjZTdiLTBhM2ItNDkzZi1hYzU1LTY3YzQxYjBiMzg4OS5qcGc"
+  },
+  {
+    "name": "A Nightmare on Elm Street",
+    "genre": "slasher",
+    "rating": 7.5,
+    "image": "https://resizing.flixster.com/DbylaYa3lcaxEI0xznM_P7V840g=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8572_p_v8_ad.jpg"
+  },
+  {
+    "name": "A Quiet Place",
+    "genre": "supernatural",
+    "rating": 7.5,
+    "image": "https://resizing.flixster.com/GId8euSNAGpcYHFXIGjOHtzGEgQ=/fit-in/180x240/v2/https://resizing.flixster.com/or3jxjzmcmu88rC-mcksfO642IU=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzNmYjhmOGMzLWU1YjctNGEyNS04OTJhLWY4YmIwMjNmZmFiMC53ZWJw"
+  },
+  {
+    "name": "Alien",
+    "genre": "supernatural",
+    "rating": 8.5,
+    "image": "https://resizing.flixster.com/4uZ_1paESM2WNszw2diZqqvAS-o=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p2571_p_v8_aw.jpg"
+  },
+  {
+    "name": "Aliens",
+    "genre": "supernatural",
+    "rating": 8.3,
+    "image": "https://resizing.flixster.com/-5ikyG7jMXnwUBPoopxKyGt7Ydo=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9384_p_v8_bk.jpg"
+  },
+  {
+    "name": "Audition",
+    "genre": "psychological",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/9Z2Z0Z8yQJ5PZ0KZ8y5Q5n5r7J0=/fit-in/180x240/v2/https://resizing.flixster.com/F0z1P5KJ0Z8Z5FQyZ8J5ZQ0n5Z=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzA4NmY5YmQyLWI3ZTgtNGI1Ny1hY2RkLTJhMTc0M2Q5ZTUxYi53ZWJw"
+  },
+  {
+    "name": "Black Christmas",
+    "genre": "slasher",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/Z5Z8QnZ8Z5JZ5Z8K5Z0QZ8Z=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6935_p_v8_ab.jpg"
+  },
+  {
+    "name": "Bride of Frankenstein",
+    "genre": "supernatural",
+    "rating": 8.0,
+    "image": "https://resizing.flixster.com/ZlszVuQXT7DhFdJUC-q7dPaKwNk=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p5436_p_v12_ai.jpg"
+  },
+  {
+    "name": "Candyman (1992)",
+    "genre": "supernatural",
+    "rating": 7.0,
+    "image": "https://resizing.flixster.com/5vTvNCvGq4_oZYyxxFG-3M-64nE=/fit-in/180x240/v2/https://resizing.flixster.com/sqPvPtU0kXbY5cSTg1oo1sTCwT0=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2MyZmVmNzU4LTU0MjktNGViYi1iYzkzLWZiNTNlZjBlYWFiNC53ZWJw"
+  },
+  {
+    "name": "Carnival of Souls",
+    "genre": "supernatural",
+    "rating": 7.2,
+    "image": "https://resizing.flixster.com/7JpC5n0sJ6TtF9y1F5S3d8Zq0Kk=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6719_p_v10_aa.jpg"
+  },
+  {
+    "name": "Carrie",
+    "genre": "psychological",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/-4rkA2lEA9pEs3yA-cGHMRGCtAc=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p825_p_v13_ae.jpg"
+  },
+  {
+    "name": "Doctor Sleep",
+    "genre": "supernatural",
+    "rating": 7.0,
+    "image": "https://resizing.flixster.com/piLj9DisCt7nJRJr6r9NgNljpbc=/fit-in/180x240/v2/https://resizing.flixster.com/3yEH8i4kAdTx7hfXOThwsLOqvXI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2E5NmVhZGY3LTA4NjctNDhkNC1hZWZhLWZjNjUzZDllMTg1YS53ZWJw"
+  },
+  {
+    "name": "Don't Breathe",
+    "genre": "psychological",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/1YtalvGJmic7oSfFGnB35NO4ugQ=/fit-in/180x240/v2/https://resizing.flixster.com/QqrCS2K1-mjyL7rA88Ko5IBRCUU=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzc2YjEzNWIxLTk5NjItNDM5ZC1iZjBlLWIxZmVjMzZkZDVkOC53ZWJw"
+  },
+  {
+    "name": "Don’t Look Now",
+    "genre": "psychological",
+    "rating": 7.3,
+    "image": "https://resizing.flixster.com/6bQZzj1P7p6d0k0xQyG4V7kYz0E=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7180_p_v10_aa.jpg"
+  },
+  {
+    "name": "Dracula",
+    "genre": "supernatural",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/q_yTR6FLwuaJY9gpcwrWTKA7p8c=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p686_p_v10_ab.jpg"
+  },
+  {
+    "name": "Eraserhead",
+    "genre": "psychological",
+    "rating": 7.3,
+    "image": "https://resizing.flixster.com/ZD9MZkKJrX9n5z2n6p9T5yQ8gH4=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8592_p_v10_ab.jpg"
+  },
+  {
+    "name": "Evil Dead II",
+    "genre": "supernatural",
+    "rating": 7.7,
+    "image": "https://resizing.flixster.com/uxziA-EHVC1QQkajj8Ch2NdAnME=/fit-in/180x240/v2/https://resizing.flixster.com/ANcLNYfsRZr4RZ7h7i2X9sOfN2I=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I5OGJjOTQ2LTdjZTctNDlkNS04ZTM3LTk2M2RkNmE0YTIyYy5qcGc="
+  },
+  {
+    "name": "Eyes Without a Face",
+    "genre": "psychological",
+    "rating": 7.6,
+    "image": "https://resizing.flixster.com/5D0s4vW6R7D1v5fT4Q4Yb7s0W1Y=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6582_p_v10_ab.jpg"
+  },
+  {
+    "name": "Freaks",
+    "genre": "psychological",
+    "rating": 7.9,
+    "image": "https://resizing.flixster.com/BqQahFGme7ohHBBBGGleeS9PtP4=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8109_p_v8_ac.jpg"
+  },
+  {
+    "name": "Get Out",
+    "genre": "psychological",
+    "rating": 7.7,
+    "image": "https://resizing.flixster.com/-nykfPqePdd6jhtUjqdMYDEsBek=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13365032_p_v8_bb.jpg"
+  },
+  {
+    "name": "Green Room",
+    "genre": "psychological",
+    "rating": 7.0,
+    "image": "https://resizing.flixster.com/BF3tXJcB90DxU_Muk_yR7NRid1M=/fit-in/180x240/v2/https://resizing.flixster.com/IRiyn743geWO0EiyLuwfsOxGoFQ=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2YzNjFkMjMwLTc5ZWYtNGRhOC1hNTAwLWRjNGJlNDA2OWM0My53ZWJw"
+  },
+  {
+    "name": "Halloween",
+    "genre": "slasher",
+    "rating": 7.7,
+    "image": "https://resizing.flixster.com/TQRGyOeP2Hgzi4SBn4YV9b2LgE8=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3499_p_v10_ae.jpg"
+  },
+  {
+    "name": "Harpoon",
+    "genre": "psychological",
+    "rating": 6.6,
+    "image": "https://resizing.flixster.com/5GYAHkvA0paIBBzmY3vCSi3edEY=/fit-in/180x240/v2/https://resizing.flixster.com/cy3-slHZKX5GmSvc3t9YSW8Uoow=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzc5OGM1MmZhLTBmMGYtNDk5Zi05YjNiLTg5OWU4MzM4ZTI5Yy53ZWJw"
+  },
+  {
+    "name": "Hellraiser",
+    "genre": "supernatural",
+    "rating": 7.0,
+    "image": "https://resizing.flixster.com/8n5P0y7zY6C5J4k8M2y8rQ5F8rA=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9538_p_v10_ab.jpg"
+  },
+  {
+    "name": "Hereditary",
+    "genre": "psychological",
+    "rating": 7.8,
+    "image": "https://resizing.flixster.com/SFhIViKfHaXT49YcrfLp6z2n9BU=/fit-in/180x240/v2/https://resizing.flixster.com/Kde2nKEbaNsSijeVORDpQ8PTrYk=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzBlZjk3ZGY1LTVjYmMtNDRmOC04MGY3LTM3NTVjODE2NTEyNS53ZWJw"
+  },
+  {
+    "name": "His House",
+    "genre": "supernatural",
+    "rating": 7.2,
+    "image": "https://resizing.flixster.com/Pi-qUe7O4n8fF3E17kw9IGTDNIU=/fit-in/180x240/v2/https://resizing.flixster.com/OnI40v_5iaeMcxv03WYplHl5l_8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2UzY2U2OGZiLTBlN2UtNDUxMi1iMmI0LTFkYTFiYzBlYzA1MC5qcGc="
+  },
+  {
+    "name": "Host",
+    "genre": "supernatural",
+    "rating": 6.7,
+    "image": "https://resizing.flixster.com/NBL2h509lZ8IWpIM5w0hWbsiroU=/fit-in/180x240/v2/https://resizing.flixster.com/0SohZuFlk6rh08bit_yTWIHlr4w=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2E3MzliYTY2LTk4ZDctNGU2Ny1hNjJmLTVjYWY1NjYyMWI0Zi53ZWJw"
+  },
+  {
+    "name": "Invasion of the Body Snatchers",
+    "genre": "supernatural",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/_1HiKxB8RHhArGwkYq5_AVWFsFw=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p101_p_v8_af.jpg"
+  },
+  {
+    "name": "It Comes at Night",
+    "genre": "psychological",
+    "rating": 6.2,
+    "image": "https://resizing.flixster.com/ja7x3GkcLNz58aNtK4TOroAqmLc=/fit-in/180x240/v2/https://resizing.flixster.com/ncsOQqbPvOZVSTS6y3lhwFdQefU=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2ExMjliMGEwLWVjNWYtNGEwNC1hNzU2LWRhNzcyNGZmY2M0Yi53ZWJw"
+  },
+  {
+    "name": "It Follows",
+    "genre": "psychological",
+    "rating": 6.8,
+    "image": "https://resizing.flixster.com/Fk_Evy-9v_5e7B4LO220XTA7Nx8=/fit-in/180x240/v2/https://resizing.flixster.com/Sh_xpK_bWDSnb_xZoRI0LhWOWiY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzcxMGY3MTc4LTY4OWEtNGU1ZC1iZjZiLTQ0YWQ4YjVhMzYwMS53ZWJw"
+  },
+  {
+    "name": "Jaws",
+    "genre": "slasher",
+    "rating": 8.0,
+    "image": "https://resizing.flixster.com/xOAeO8lhaRNEJXvQBS1rWq3SdWQ=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8174_p_v8_av.jpg"
+  },
+  {
+    "name": "Kwaidan",
+    "genre": "supernatural",
+    "rating": 7.7,
+    "image": "https://resizing.flixster.com/0K8F2M5yZQp6J1yZz0n5Z5r7JpI=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11042_p_v10_aa.jpg"
+  },
+  {
+    "name": "La Llorona",
+    "genre": "supernatural",
+    "rating": 6.9,
+    "image": "https://resizing.flixster.com/zkmjJTtz_GIyT65P57wQm4KzTwI=/fit-in/180x240/v2/https://resizing.flixster.com/PZwvNr-l3RJ69BbLwRCbE2BS89U=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Y2Y2ViODliLTJlNmItNGQyNS1iMTE3LWU3OTAzZjI5Yjg2ZC53ZWJw"
+  },
+  {
+    "name": "Let the Right One In",
+    "genre": "supernatural",
+    "rating": 7.9,
+    "image": "https://resizing.flixster.com/oLNICHyrHLPL5plt1nbXPHeHTy8=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p183697_p_v12_ao.jpg"
+  },
+  {
+    "name": "Lights Out",
+    "genre": "supernatural",
+    "rating": 6.6,
+    "image": "https://resizing.flixster.com/h9GbLPakRQK6vwl6MizD9GIdNCo=/fit-in/180x240/v2/https://resizing.flixster.com/r5o1ChhdbJMqUsD5MEcb9AgiUzw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzFkYWNlNWU3LWJkZWUtNDMwOC1hN2MwLTJmNGFkM2M5MGY4OS53ZWJw"
+  },
+  {
+    "name": "Martyrs",
+    "genre": "psychological",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/Z8Z5Z0QnZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/Z0QZ8Z5Z0QZ8Z5K5Z0Z8Z=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzM3M2U2Y2E2LWFiOTQtNGFjNy04NmI4LWZjYmM1ZTY4OTcwMy53ZWJw"
+  },
+  {
+    "name": "Midsommar",
+    "genre": "psychological",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/voYC76KUuYXYI5fpZAAViN3-Lvs=/fit-in/180x240/v2/https://resizing.flixster.com/5_6JUaZOyYgTKo_AR_nmHwogdYw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzMyZDg4YzQ5LTNjOTQtNGRmNS04ZGYwLWMwNzM3ZDUyODBiNC53ZWJw"
+  },
+  {
+    "name": "Night of the Living Dead",
+    "genre": "supernatural",
+    "rating": 8.0,
+    "image": "https://resizing.flixster.com/hJtVIvZUkUc5rG6AD-LQEExejBw=/fit-in/180x240/v2/https://resizing.flixster.com/KgRRZ0W0mHyTA5z_JrWGrOOdrcs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzY2MWVkNGE5LWJjOTYtNGVhMC05MzViLTYyM2YyZWM5MzNkNy53ZWJw"
+  },
+  {
+    "name": "Oculus",
+    "genre": "supernatural",
+    "rating": 6.5,
+    "image": "https://resizing.flixster.com/jSvXZDDZapHdRnhfgr2a_MU2EHs=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10205083_p_v10_ag.jpg"
+  },
+  {
+    "name": "Paranormal Activity",
+    "genre": "supernatural",
+    "rating": 6.6,
+    "image": "https://resizing.flixster.com/JbNI1B4jrvmxGxDT4ASosRUaegY=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7836894_p_v10_ao.jpg"
+  },
+  {
+    "name": "Peeping Tom",
+    "genre": "psychological",
+    "rating": 7.5,
+    "image": "https://resizing.flixster.com/Ep5oAmrytJJ8aS-xpzC-aXPlybc=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p1868_p_v8_ab.jpg"
+  },
+  {
+    "name": "Poltergeist",
+    "genre": "supernatural",
+    "rating": 7.3,
+    "image": "https://resizing.flixster.com/Z8Z5Z0QnZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10694_p_v8_ab.jpg"
+  },
+  {
+    "name": "Possession",
+    "genre": "psychological",
+    "rating": 7.3,
+    "image": "https://resizing.flixster.com/8Z5Z0QnZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8473_p_v8_ab.jpg"
+  },
+  {
+    "name": "Psycho",
+    "genre": "psychological",
+    "rating": 8.2,
+    "image": "https://resizing.flixster.com/EsHOEUrdERKLA3ogZtLCG9-lky4=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p283_p_v8_an.jpg"
+  },
+  {
+    "name": "Re-Animator",
+    "genre": "supernatural",
+    "rating": 7.2,
+    "image": "https://resizing.flixster.com/1Ink4otAQrR8nwxlT9CKpciruXA=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9427_p_v11_ak.jpg"
+  },
+  {
+    "name": "Ready or Not",
+    "genre": "slasher",
+    "rating": 6.8,
+    "image": "https://resizing.flixster.com/BuhUfHdyftlLNq8TMgkssrNiLMM=/fit-in/180x240/v2/https://resizing.flixster.com/4AQw7KZZEnT4KvWQvMoYuiGgRzE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzJmNWQ2M2ZhLWJmN2EtNDBmYi1hNTJhLTI1NTNlODkxZDNiYi53ZWJw"
+  },
+  {
+    "name": "Repulsion",
+    "genre": "psychological",
+    "rating": 7.6,
+    "image": "https://resizing.flixster.com/AZwSOyS4dvd26XBBWjXekBN0dEw=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p5617_p_v13_ad.jpg"
+  },
+  {
+    "name": "Ringu",
+    "genre": "supernatural",
+    "rating": 7.2,
+    "image": "https://resizing.flixster.com/1kN-A7lSGGTGE8qRKJjgrn3wSQA=/fit-in/180x240/v2/https://resizing.flixster.com/N_oMuKgcLTxoodu38Snm02MlpMI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzVkMDQwN2JkLWFlNzUtNDdhZS1hYmRiLWEzMDZmOGFmYWYzZC5qcGc="
+  },
+  {
+    "name": "Scream",
+    "genre": "slasher",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/TpHHXE1gqeArU5p3Ru-TWFZ0G1g=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18852_p_v10_al.jpg"
+  },
+  {
+    "name": "Suspiria",
+    "genre": "supernatural",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/9Z5nZ8Z0Q5Z8F5JZ5Q8ZK5nZ0=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p2157_p_v8_ab.jpg"
+  },
+  {
+    "name": "The Babadook",
+    "genre": "psychological",
+    "rating": 7.0,
+    "image": "https://resizing.flixster.com/sfWYkCxiRd-7ob2nUy_oxJEQ4-E=/fit-in/180x240/v2/https://resizing.flixster.com/p78CBYP1LZ5ZtyD594wOS2t9B0s=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I1MzBlZjJlLTdlZTktNDg4ZS1hZGFmLThmMDc5MDEzNGQwZi5qcGc="
+  },
+  {
+    "name": "The Beyond",
+    "genre": "supernatural",
+    "rating": 6.9,
+    "image": "https://resizing.flixster.com/5Z0Z8Z5QnZ8J5FZ5K5Z0ZQ8Z5=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10174_p_v8_ab.jpg"
+  },
+  {
+    "name": "The Blair Witch Project",
+    "genre": "supernatural",
+    "rating": 6.8,
+    "image": "https://resizing.flixster.com/8JYF3QZ0PZ8yFZ5M5n5JZ1D7z0I=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p2360_p_v8_ac.jpg"
+  },
+  {
+    "name": "The Cabin in the Woods",
+    "genre": "supernatural",
+    "rating": 7.0,
+    "image": "https://resizing.flixster.com/kjTbCEM7tWc30iGH8tzfpVHK4_A=/fit-in/180x240/v2/https://resizing.flixster.com/4F6nG-iEhPX1rVNMCqGk2CBLIIk=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2U0ZTQzNjUxLWJhNjctNDJmMS1iZTAwLTE2ZjQwNThmYTVkMS5qcGc="
+  },
+  {
+    "name": "The Cabinet of Dr. Caligari",
+    "genre": "psychological",
+    "rating": 8.0,
+    "image": "https://resizing.flixster.com/pohphO-pk1Nco8SXkA78Zc8cWus=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6890_p_v10_ac.jpg"
+  },
+  {
+    "name": "The Changeling",
+    "genre": "supernatural",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/Q8D2Z8n5yF7KJ0G5Z3J1p8k8n5Y=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11489_p_v8_aa.jpg"
+  },
+  {
+    "name": "The Conjuring",
+    "genre": "supernatural",
+    "rating": 7.5,
+    "image": "https://resizing.flixster.com/MCUbACgoaVmb3Lfr4s9Qp6zsf6w=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9379266_p_v8_ah.jpg"
+  },
+  {
+    "name": "The Conjuring 2",
+    "genre": "supernatural",
+    "rating": 7.3,
+    "image": "https://resizing.flixster.com/bP0imxMqw2abHtUKgRIwr2BAP-M=/fit-in/180x240/v2/https://resizing.flixster.com/d0rGbr5GoO0VuLDyG4WdCL2LZbs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZmOGI0NDk3LTA4NDYtNGYzNi04ZGZlLWRkMzczM2ExMWZjOC53ZWJw"
+  },
+  {
+    "name": "The Descent",
+    "genre": "supernatural",
+    "rating": 7.2,
+    "image": "https://resizing.flixster.com/5Z8Z0QnZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p36363_p_v8_ab.jpg"
+  },
+  {
+    "name": "The Devil’s Backbone",
+    "genre": "supernatural",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/9Dk2bGZ3n5ZzZ1p4yK5F0mY1PqA=/fit-in/180x240/v2/https://resizing.flixster.com/QJ5uZJrR6N7h5X0r2E5d3E0P1k=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzRkZTYxZTk2LTI2NmItNGJjZi1iM2E4LTJhM2YyZWRjNzU5ZS53ZWJw"
+  },
+  {
+    "name": "The Evil Dead",
+    "genre": "supernatural",
+    "rating": 7.0,
+    "image": "https://resizing.flixster.com/Z8Z5Z0QnZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8120_p_v8_ab.jpg"
+  },
+  {
+    "name": "The Exorcist",
+    "genre": "supernatural",
+    "rating": 8.1,
+    "image": "https://resizing.flixster.com/FJTx0qCDvLcbmWg0tHeAhE6NQp4=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6107_p_v10_az.jpg"
+  },
+  {
+    "name": "The Fly",
+    "genre": "supernatural",
+    "rating": 7.5,
+    "image": "https://resizing.flixster.com/1rY0kEw3FzA4y7pXy9wZ9uJ9m4I=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9221_p_v8_ac.jpg"
+  },
+  {
+    "name": "The Fly (1986)",
+    "genre": "supernatural",
+    "rating": 7.6,
+    "image": "https://resizing.flixster.com/EDczYDykdA4i25ZPpPb6jwz6EX0=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9478_p_v8_at.jpg"
+  },
+  {
+    "name": "The Fog",
+    "genre": "supernatural",
+    "rating": 6.8,
+    "image": "https://resizing.flixster.com/8Zp2k9Z5Qn0Z8FZ5ZK5n5Z8QJ0=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7423_p_v8_ab.jpg"
+  },
+  {
+    "name": "The Haunting",
+    "genre": "supernatural",
+    "rating": 7.5,
+    "image": "https://resizing.flixster.com/0Z8Z5QnZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6700_p_v8_ab.jpg"
+  },
+  {
+    "name": "The Innocents",
+    "genre": "supernatural",
+    "rating": 7.7,
+    "image": "https://resizing.flixster.com/NtidT7XC4bEZGG3mKe_vxYO_4Pw=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p6707_p_v10_ad.jpg"
+  },
+  {
+    "name": "The Invisible Man",
+    "genre": "supernatural",
+    "rating": 7.2,
+    "image": "https://resizing.flixster.com/LfxWXSCZpzs7Sby9l5RQgaMAMcc=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p5920_p_v10_ab.jpg"
+  },
+  {
+    "name": "The Invitation",
+    "genre": "psychological",
+    "rating": 6.9,
+    "image": "https://resizing.flixster.com/Z8Z5Z0QnZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/3QJZ8Z0Q5Z8Z5ZK5Z0Z8Z=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzU2YzM4OTI4LTUxYWEtNDY4Yy05Njg0LTVkZmQ1NDA4MjQ3Zi53ZWJw"
+  },
+  {
+    "name": "The Lodge",
+    "genre": "psychological",
+    "rating": 6.1,
+    "image": "https://resizing.flixster.com/CVZfRiaL8uF7VEJO2PMXSOqyDm8=/fit-in/180x240/v2/https://resizing.flixster.com/ZRLiPCsPJmGCKa20-ljdUoByBkc=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2JlMWQ2ZTQzLWFiZTAtNDAyNS05ZWUwLTQxZmYxZmM3OWQyOC53ZWJw"
+  },
+  {
+    "name": "The Lost Boys",
+    "genre": "supernatural",
+    "rating": 7.3,
+    "image": "https://resizing.flixster.com/F8zmeaaVsFiOcGNfir_4Yo0UBLM=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10177_p_v8_ap.jpg"
+  },
+  {
+    "name": "The Love Witch",
+    "genre": "supernatural",
+    "rating": 6.5,
+    "image": "https://resizing.flixster.com/J7L9VaqEuf107vjC9GGw-0Uyn9g=/fit-in/180x240/v2/https://resizing.flixster.com/facWpSV0D7NKOGp_EfjnrT-9Nhg=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzBkY2Q0MzZiLTc3NzEtNGU0OS04OGRlLTk3MTk4ODc3ZTk3YS53ZWJw"
+  },
+  {
+    "name": "The Loved Ones",
+    "genre": "psychological",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/jdFbm6jdJYUewSNcs-nxyR_icJI=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8363898_p_v10_ae.jpg"
+  },
+  {
+    "name": "The Mist",
+    "genre": "supernatural",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/RI9yqaxZUnNlhLxKLWqDPxV9-t8=/fit-in/180x240/v2/https://resizing.flixster.com/VCN_jBn6yk9fvisJDPaEP4nvIGA=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzUzZWUzZjA4LTEzM2EtNDU5YS1hZjI1LTJhYTgyZjZiNTEyMC5qcGc="
+  },
+  {
+    "name": "The Night of the Hunter",
+    "genre": "psychological",
+    "rating": 8.0,
+    "image": "https://resizing.flixster.com/Z8QZ5Z0nZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p2653_p_v8_ab.jpg"
+  },
+  {
+    "name": "The Omen",
+    "genre": "supernatural",
+    "rating": 7.5,
+    "image": "https://resizing.flixster.com/3Z2M5p8J5B0Zz4r7nQYk8FZ5kJY=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14858_p_v8_ac.jpg"
+  },
+  {
+    "name": "The Orphanage",
+    "genre": "supernatural",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/5M8K0FZP8q2n5rZK1C9zKJm1dIY=/fit-in/180x240/v2/https://resizing.flixster.com/6Wz1QzZ2H8P0Z2D8yM1Y6z8B0U=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Y2NDkzMjc1LTBjZTctNGJjNC1hZTZmLWU1N2Q5YmU0NjE0YS53ZWJw"
+  },
+  {
+    "name": "The Others",
+    "genre": "supernatural",
+    "rating": 7.6,
+    "image": "https://resizing.flixster.com/Z8Z5Z0QnZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/NbD7tY0mL6F70D3TIBq2A3m4VjI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzA2ZGYzMjk1LWE4YzItNDk1NC05NzE4LWI2NjA4YjQ5MDkzYS53ZWJw"
+  },
+  {
+    "name": "The Platform",
+    "genre": "psychological",
+    "rating": 7.0,
+    "image": "https://resizing.flixster.com/1DUI3sASk2z4vusbqh-bYq4vPh4=/fit-in/180x240/v2/https://resizing.flixster.com/XwTNbjwSHIWCpRygYzSgcGgxivE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzUzMzNmMjRjLTc2YzgtNGRhMS1hMDJkLTM1MjZmYzQ4OGFjZi53ZWJw"
+  },
+  {
+    "name": "The Ring",
+    "genre": "supernatural",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/1kN-A7lSGGTGE8qRKJjgrn3wSQA=/fit-in/180x240/v2/https://resizing.flixster.com/N_oMuKgcLTxoodu38Snm02MlpMI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzVkMDQwN2JkLWFlNzUtNDdhZS1hYmRiLWEzMDZmOGFmYWYzZC5qcGc="
+  },
+  {
+    "name": "The Shallows",
+    "genre": "supernatural",
+    "rating": 6.4,
+    "image": "https://resizing.flixster.com/s4k5Y4pVTA__q92tPrpvwgCTRIw=/fit-in/180x240/v2/https://resizing.flixster.com/ncds8abaQt6E5NyRBI8xN6_ddUg=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VmMmMyZDQ5LWM3Y2UtNDJlYi04N2EzLTU3NTU3MTY4ZWM3Mi53ZWJw"
+  },
+  {
+    "name": "The Shining",
+    "genre": "psychological",
+    "rating": 8.4,
+    "image": "https://resizing.flixster.com/Sby4hEFXeBqlBA3YKxdqzg1HhRU=/fit-in/180x240/v2/https://resizing.flixster.com/5E5qZzbrG8KdvlmDKFjnun2HBog=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzA3ZGFkNTA3LTEwZjEtNDM2Yy1hYmQxLWMyMjI4ZjY1ZjBkNy5qcGc="
+  },
+  {
+    "name": "The Silence of the Lambs",
+    "genre": "psychological",
+    "rating": 8.6,
+    "image": "https://resizing.flixster.com/7-lNwGZYmqtDrxyg6eQXHvAXMF4=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13013_p_v11_as.jpg"
+  },
+  {
+    "name": "The Sixth Sense",
+    "genre": "supernatural",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/Z8Z5Z0QnZ8Z5JZ5Z8K5Z0QZ8=/fit-in/180x240/v2/https://resizing.flixster.com/6M0Z9e1Xr2j4FzR7M1p9YJ3ZK5I=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzI3ZGM2ZjFlLWQ5MTItNGVhNy05YTAzLWYyYjE2Y2YxZTE5Mi53ZWJw"
+  },
+  {
+    "name": "The Texas Chain Saw Massacre",
+    "genre": "slasher",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/Fy3r1G1E5F8D2C6E3F5zJ8N5zIY=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7287_p_v8_ac.jpg"
+  },
+  {
+    "name": "The Thing",
+    "genre": "supernatural",
+    "rating": 8.2,
+    "image": "https://resizing.flixster.com/Z0kxWRBHav5zQk2yn4JJScWrse0=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p5550_p_v8_aa.jpg"
+  },
+  {
+    "name": "The Vanishing",
+    "genre": "psychological",
+    "rating": 7.8,
+    "image": "https://resizing.flixster.com/ROlcUiCi6J9boadk3CcwoEx22gQ=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p13668_p_v10_aa.jpg"
+  },
+  {
+    "name": "The Wailing",
+    "genre": "supernatural",
+    "rating": 7.4,
+    "image": "https://resizing.flixster.com/ES-k4d2x1vJbQgTtSKxOCtB8umw=/fit-in/180x240/v2/https://resizing.flixster.com/iaZxTaMHpyA_1f7ozbwcXtDST5Y=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzIyZGZhM2FiLTQ1ZGItNDA2ZC1hZmViLWViYTdhNmViYjkzMy53ZWJw"
+  },
+  {
+    "name": "The Witch",
+    "genre": "psychological",
+    "rating": 6.9,
+    "image": "https://resizing.flixster.com/jV_p5jHWmbcKxrlz87_jf4F1bjM=/fit-in/180x240/v2/https://resizing.flixster.com/Y5qh3qgd541ksNMjkcP3cEKTGMg=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VmMTQ1YzE4LWE5MzUtNGZlNy05MzUzLTAxYWY1NWMzZGU0Zi53ZWJw"
+  },
+  {
+    "name": "Train to Busan",
+    "genre": "supernatural",
+    "rating": 7.6,
+    "image": "https://resizing.flixster.com/1hsBr2ExMPtRnwcO_x6JkfyBOtA=/fit-in/180x240/v2/https://resizing.flixster.com/GyEHnjx27V_miqO8LgR_SjqPjDs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Y0OGRkNTc2LWMzZGMtNDljMS05NDhlLWZhMzU1NDIzMGZkMC53ZWJw"
+  },
+  {
+    "name": "Under the Shadow",
+    "genre": "supernatural",
+    "rating": 7.1,
+    "image": "https://resizing.flixster.com/kH9WE2_xfE5r6smP2ccQmQ09ClU=/fit-in/180x240/v2/https://resizing.flixster.com/Kw1Wwzgz0f3_Do10xgV1nxoDzpI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzI0ZDJmZmNmLTI0MWUtNDAzMC04NWI5LTBhMWZhMzA3ZDE2YS53ZWJw"
+  },
+  {
+    "name": "Vampyr",
+    "genre": "supernatural",
+    "rating": 7.6,
+    "image": "https://resizing.flixster.com/7PhYAMTQWxjt9aVE1_xCKSL6w-g=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p1254_p_v7_ab.jpg"
+  },
+  {
+    "name": "Videodrome",
+    "genre": "psychological",
+    "rating": 7.2,
+    "image": "https://resizing.flixster.com/Z5Z8QnZ8Z5JZ5Z8K5Z0QZ8Z=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8557_p_v8_ab.jpg"
+  },
+  {
+    "name": "We Are Still Here",
+    "genre": "supernatural",
+    "rating": 6.4,
+    "image": "https://resizing.flixster.com/0N10VhGXmY1sG3DqNRkLxgxvHFI=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11632828_p_v13_ad.jpg"
+  },
+  {
+    "name": "You're Next",
+    "genre": "slasher",
+    "rating": 6.6,
+    "image": "https://resizing.flixster.com/CpqFaM7OGghWLaj0Yi0cbZDn1PI=/fit-in/180x240/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8843506_p_v10_aa.jpg"
+  },
+  {
+    "name": "Zombieland",
+    "genre": "slasher",
+    "rating": 7.6,
+    "image": "https://resizing.flixster.com/4Qfu_cDu9l26YpnASQTHD-kmEgk=/fit-in/180x240/v2/https://resizing.flixster.com/3mXppyuoz_G-md3zWzEWzwxD6c0=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzJhYjlhYTkzLTk2YjUtNDI5My1iNzQ2LWUyNjFkMGMzMmVmNy5qcGc="
+  }
+]

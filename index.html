@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HorrorFlix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="navbar">
+  <span class="logo">HorrorFlix</span>
+</header>
+
+<section class="filters">
+  <input id="searchInput" type="text" placeholder="Search horror movies..." />
+
+  <select id="genreFilter">
+    <option value="">All Sub-Genres</option>
+    <option value="supernatural">Supernatural</option>
+    <option value="psychological">Psychological</option>
+    <option value="slasher">Slasher</option>
+  </select>
+
+  <select id="ratingFilter">
+    <option value="">Any Rating</option>
+    <option value="7">7+</option>
+    <option value="8">8+</option>
+  </select>
+
+  <button id="randomBtn">🎲 Pick Random</button>
+</section>
+
+<section id="movieGrid" class="movie-grid"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
